@@ -1,0 +1,12 @@
+Exercicio 01 - ProjetoValidarCPF
+Exercicio 02 - ProjetoReajusteSalarial
+Exercicio 03 -
+Exercicio 04 e 05 - ExerciciosServlet
+
+Grupo:
+
+Carlos Henrique Lima
+
+Guilherme Barbosa
+
+Gustavo Silva Ramos

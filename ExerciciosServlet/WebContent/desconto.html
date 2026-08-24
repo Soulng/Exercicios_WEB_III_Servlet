@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cálculo de Desconto</title>
+</head>
+<body>
+    <h2>Calculadora de Desconto</h2>
+    <form action="DescontoServlet" method="post">
+        <label>Valor da Compra (R$):</label><br>
+        <input type="number" step="0.01" name="valor" required><br><br>
+
+        <label>Forma de Pagamento:</label><br>
+        <select name="pagamento">
+            <option value="PIX">PIX (10% OFF)</option>
+            <option value="DEBITO">Cartão de Débito (5% OFF)</option>
+            <option value="CREDITO">Cartão de Crédito</option>
+        </select><br><br>
+
+        <button type="submit">Calcular</button>
+    </form>
+</body>
+</html>
